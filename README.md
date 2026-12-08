@@ -110,7 +110,7 @@ A collection of **Dynamics 365 Finance & Operations / X++ exports**, reporting-r
 
 ### 07 · Power BI Star Schema Data Modeling
 
-<a href="https://github.com/bhagabatabrahma0106-dotcom/powerbi-star-schema-data-modeling" title="Power BI Star Schema Data Modeling source repository"><img src="assets/v2/projects/powerbi-star-schema.svg" alt="Illustrated Power BI star schema data modeling project card: Power BI, Power Query, DAX and row-level security" width="100%" /></a>
+<a href="https://github.com/bhagabatabrahma0106-dotcom/powerbi-star-schema-data-modeling" title="Power BI Star Schema Data Modeling source repository"><img src="assets/v2/projects/powerbi-star-schema.png" alt="Power BI star schema data modeling project card: Power BI, Power Query, DAX and row-level security" width="100%" /></a>
 
 **From a messy 22-sheet Excel workbook to a clean star-schema model** — 6 dimensions, 6 facts, DAX measures and region-based row-level security, documented end to end.
 
