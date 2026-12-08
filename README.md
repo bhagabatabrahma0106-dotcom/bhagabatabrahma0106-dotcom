@@ -58,7 +58,7 @@ I enjoy translating business questions into structured datasets, validated metri
 
 ## 🚀 Featured projects
 
-**Six independent portfolio case studies.** The charts on these cards are original *illustrative artwork*, not screenshots of verified running dashboards. Each card links to an accessible source repository; documentation links lead to actual files. No unverified live demo is claimed.
+**Seven independent portfolio case studies.** The charts on these cards are original *illustrative artwork*, not screenshots of verified running dashboards. Each card links to an accessible source repository; documentation links lead to actual files. No unverified live demo is claimed.
 
 ### 01 · UrbanCart — Retail Analytics
 
@@ -108,8 +108,16 @@ A collection of **Dynamics 365 Finance & Operations / X++ exports**, reporting-r
 
 **[Source code](https://github.com/bhagabatabrahma0106-dotcom/ERP-Reporting-Data-Analysis-using-Microsoft-Dynamics-365-F-O)** · **[Setup & review](https://github.com/bhagabatabrahma0106-dotcom/ERP-Reporting-Data-Analysis-using-Microsoft-Dynamics-365-F-O/blob/main/docs/SETUP_AND_REVIEW.md)**
 
+### 07 · Power BI Star Schema Data Modeling
+
+<a href="https://github.com/bhagabatabrahma0106-dotcom/powerbi-star-schema-data-modeling" title="Power BI Star Schema Data Modeling source repository"><img src="https://raw.githubusercontent.com/bhagabatabrahma0106-dotcom/powerbi-star-schema-data-modeling/main/assets/data_model.png" alt="Illustrated Power BI star schema data modeling project card: Power BI, Power Query, DAX and row-level security" width="100%" /></a>
+
+**From a messy 22-sheet Excel workbook to a clean star-schema model** with **Power BI Desktop, Power Query (M) and DAX**, 6 dimensions, 6 facts and region-based row-level security. Data quality and modeling decisions are documented end to end.
+
+**[Source code](https://github.com/bhagabatabrahma0106-dotcom/powerbi-star-schema-data-modeling)** · **[Documentation](https://github.com/bhagabatabrahma0106-dotcom/powerbi-star-schema-data-modeling/blob/main/README.md)**
+
 <details>
-<summary><strong>Compare all six projects by stack and scope</strong></summary>
+<summary><strong>Compare all seven projects by stack and scope</strong></summary>
 
 | Project | Stack | Evidence available |
 |---|---|---|
@@ -119,6 +127,7 @@ A collection of **Dynamics 365 Finance & Operations / X++ exports**, reporting-r
 | SuperStore | Python · SQL Server · Excel | Notebook, SQL, dashboard screenshot and video |
 | Banking Transactions | Python · Excel · SQL Server | Notebook, sample workbook and T-SQL |
 | Dynamics 365 F&O | X++ · Dynamics 365 F&O · SSRS | .axpp exports, design document and review notes |
+| Power BI Star Schema Data Modeling | Power BI · Power Query · DAX | Star schema model, PBIX, Power Query, DAX, RLS and full documentation |
 
 </details>
 
