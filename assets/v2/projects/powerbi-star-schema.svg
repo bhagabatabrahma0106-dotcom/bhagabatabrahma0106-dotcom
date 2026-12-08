@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="276" viewBox="0 0 1000 276" role="img" aria-labelledby="title desc"><title id="title">Power BI Star Schema Data Modeling project card</title><desc id="desc">DATA MODELING PROJECT: Power BI Star Schema. Tools: Power BI, Power Query, DAX, RLS. Illustrative model view: fact_sales connected to dimension tables, 22 sheets to 14 tables and 11 relationships. Artwork, not a report screenshot.</desc><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1124"/><stop offset=".55" stop-color="#151438"/><stop offset="1" stop-color="#082744"/></linearGradient><radialGradient id="factGlow" cx="50%" cy="50%" r="50%"><stop stop-color="#2DD4BF" stop-opacity=".4"/><stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/></radialGradient><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#1E293B"/></pattern><filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="1" y="1" width="998" height="274" rx="19" fill="url(#bg)" stroke="#14B8A6" stroke-width="2"/>
+<rect x="24" y="29" width="594" height="232" rx="15" fill="#080E1C" opacity=".9"/>
+<path d="M634 38V239" stroke="#45527A" stroke-width="2" opacity=".85"/>
+<circle cx="55" cy="55" r="22" fill="#14B8A6" opacity=".27"/>
+<text x="40" y="63" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#5EEAD4" font-weight="800">07</text>
+<text x="40" y="110" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#5EEAD4" font-weight="800" letter-spacing="2">DATA MODELING PROJECT</text>
+<text x="40" y="163" font-family="Arial,Helvetica,sans-serif" font-size="43" fill="#F8FAFC" font-weight="800">Power BI Star Schema</text>
+<text x="41" y="203" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#D7E2F3" font-weight="500">Power Query, DAX and row-level security</text>
+<rect x="38" y="226" width="548" height="29" rx="10" fill="#121B37" stroke="#38466B" stroke-width="1.5"/>
+<text x="52" y="246" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#E5EBF7" font-weight="600">Power BI  ·  Power Query  ·  DAX  ·  RLS</text>
+<rect x="650" y="36" width="317" height="204" rx="15" fill="#0B162F" stroke="#334575" stroke-width="1.5"/>
+<rect x="651" y="37" width="315" height="202" rx="14" fill="url(#dots)"/>
+<text x="671" y="62" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#5EEAD4" font-weight="700" letter-spacing="1.5">ILLUSTRATIVE MODEL VIEW</text>
+<ellipse cx="808" cy="163" rx="74" ry="54" fill="url(#factGlow)"/>
+<g stroke="#2DD4BF" stroke-width="1.5" opacity=".65"><path d="M808 163L808 88"/><path d="M808 163L706 129"/><path d="M808 163L910 129"/><path d="M808 163L706 205"/><path d="M808 163L910 205"/></g>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+<rect x="772" y="74" width="72" height="28" rx="7" fill="#101A2E" stroke="#38466B" stroke-width="1.5"/><text x="808" y="92" font-size="11" fill="#A5F3FC" font-weight="600">dim_date</text>
+<rect x="664" y="112" width="84" height="34" rx="7" fill="#101A2E" stroke="#38466B" stroke-width="1.5"/><text x="706" y="133" font-size="11" fill="#A5F3FC" font-weight="600">dim_customer</text>
+<rect x="868" y="112" width="84" height="34" rx="7" fill="#101A2E" stroke="#38466B" stroke-width="1.5"/><text x="910" y="133" font-size="11" fill="#A5F3FC" font-weight="600">dim_product</text>
+<rect x="664" y="188" width="84" height="34" rx="7" fill="#101A2E" stroke="#38466B" stroke-width="1.5"/><text x="706" y="209" font-size="11" fill="#A5F3FC" font-weight="600">dim_geo</text>
+<rect x="868" y="188" width="84" height="34" rx="7" fill="#101A2E" stroke="#38466B" stroke-width="1.5"/><text x="910" y="209" font-size="11" fill="#A5F3FC" font-weight="600">dim_campaign</text>
+<rect x="764" y="140" width="88" height="46" rx="10" fill="#0F766E" stroke="#5EEAD4" stroke-width="2" filter="url(#glow)"/><text x="808" y="160" font-size="13" fill="#FFFFFF" font-weight="800">fact_sales</text><text x="808" y="175" font-size="9" fill="#A7F3D0">6 facts · grain: line</text>
+<text x="808" y="233" font-size="11" fill="#64748B" font-weight="600">22 sheets → 14 tables · 11 relationships</text>
+</g></svg>
