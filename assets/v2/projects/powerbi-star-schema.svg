@@ -1,24 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="276" viewBox="0 0 1000 276" role="img" aria-labelledby="title description"><title id="title">Power BI Star Schema Data Modeling project card</title><desc id="description">POWER BI DATA MODELING: Star schema with Power Query, DAX and row-level security. Tools: Power BI  ·  Power Query  ·  DAX. Diagram is illustrative artwork, not an actual report screenshot.</desc><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1124"/><stop offset=".55" stop-color="#151438"/><stop offset="1" stop-color="#082744"/></linearGradient><linearGradient id="purple" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7C3AED"/><stop offset="1" stop-color="#4F46E5"/></linearGradient><linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2563EB"/><stop offset="1" stop-color="#14B8A6"/></linearGradient><linearGradient id="soft" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171638"/><stop offset="1" stop-color="#101A2E"/></linearGradient><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="14"/></filter></defs><rect x="1" y="1" width="998" height="274" rx="19" fill="url(#bg)" stroke="#14B8A6" stroke-width="2"/>
-<rect x="24" y="29" width="594" height="232" rx="15" fill="#080E1C" opacity=".9"/>
-<path d="M634 38V239" stroke="#45527A" stroke-width="2" opacity=".85"/>
-<circle cx="55" cy="55" r="22" fill="#14B8A6" opacity=".27"/>
-<text x="40" y="63" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#5EEAD4" font-weight="800" >07</text>
-<text x="40" y="110" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#5EEAD4" font-weight="800" letter-spacing="2">POWER BI DATA MODELING</text>
-<text x="40" y="163" font-family="Arial,Helvetica,sans-serif" font-size="43" fill="#F8FAFC" font-weight="800" >Power BI Star Schema</text>
-<text x="41" y="203" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#D7E2F3" font-weight="500" >Data modeling with Power Query &amp; DAX</text>
-<rect x="38" y="226" width="548" height="29" rx="10" fill="#121B37" stroke="#38466B" stroke-width="1.5"/>
-<text x="52" y="246" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#E5EBF7" font-weight="600" >Power BI  ·  Power Query  ·  DAX</text>
-<!-- Illustrative star schema; diagram, not an actual report screenshot -->
-<rect x="650" y="36" width="317" height="204" rx="15" fill="#0B162F" stroke="#334575" stroke-width="1.5"/>
-<text x="671" y="62" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#B5C9E9" font-weight="700" >ILLUSTRATIVE STAR SCHEMA</text>
-<g stroke="#5EEAD4" stroke-width="1.6" opacity=".75">
-<path d="M808 154 L808 89"/><path d="M808 154 L704 124"/><path d="M808 154 L704 189"/><path d="M808 154 L912 124"/><path d="M808 154 L912 189"/>
-</g>
-<g font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="600" text-anchor="middle">
-<rect x="778" y="76" width="60" height="26" rx="6" fill="#101A2E" stroke="#38466B" stroke-width="1.5"/><text x="808" y="93" fill="#A5F3FC">dim_date</text>
-<rect x="672" y="110" width="64" height="28" rx="6" fill="#101A2E" stroke="#38466B" stroke-width="1.5"/><text x="704" y="128" fill="#A5F3FC">dim_customer</text>
-<rect x="672" y="175" width="64" height="28" rx="6" fill="#101A2E" stroke="#38466B" stroke-width="1.5"/><text x="704" y="193" fill="#A5F3FC">dim_product</text>
-<rect x="880" y="110" width="64" height="28" rx="6" fill="#101A2E" stroke="#38466B" stroke-width="1.5"/><text x="912" y="128" fill="#A5F3FC">dim_geo</text>
-<rect x="880" y="175" width="64" height="28" rx="6" fill="#101A2E" stroke="#38466B" stroke-width="1.5"/><text x="912" y="193" fill="#A5F3FC">dim_campaign</text>
-<rect x="766" y="132" width="84" height="44" rx="8" fill="#0F766E" opacity=".9" stroke="#5EEAD4" stroke-width="2"/><text x="808" y="151" fill="#ECFDF5" font-size="11">fact_sales</text><text x="808" y="166" fill="#99F6E4" font-size="8">6 dims · 6 facts</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="315" viewBox="0 0 1000 315" role="img" aria-labelledby="title desc"><title id="title">Power BI Star Schema Data Modeling project card</title><desc id="desc">DATA MODELING PROJECT: Power BI Star Schema. Tools: Power BI, Power Query, DAX, RLS. Illustrative model view: 22 sheets to 14 tables and 11 relationships. Diagram is illustrative artwork, not an actual report screenshot.</desc>
+<rect x="2" y="2" width="996" height="311" rx="20" fill="#0B1120" stroke="#3B82F6" stroke-width="3"/>
+<path d="M600 34V281" stroke="#1E3A5F" stroke-width="2"/>
+<circle cx="78" cy="70" r="38" fill="none" stroke="#3B82F6" stroke-width="3"/>
+<text x="78" y="83" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="800" fill="#FFFFFF">07</text>
+<text x="50" y="152" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#60A5FA" letter-spacing="3.5">DATA MODELING PROJECT</text>
+<text x="46" y="225" font-family="Arial,Helvetica,sans-serif" font-size="54" font-weight="800" fill="#FFFFFF">Power BI Star Schema</text>
+<text x="50" y="268" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="400" fill="#CBD5E1">Power Query, DAX and row-level security</text>
+<rect x="48" y="284" width="425" height="36" rx="18" fill="#111A2E" stroke="#334155" stroke-width="1.5"/>
+<text x="260" y="308" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="600" fill="#E2E8F0">Power BI · Power Query · DAX · RLS</text>
+<rect x="620" y="30" width="350" height="255" rx="14" fill="#0A1020" stroke="#1E3A5F" stroke-width="1.5"/>
+<text x="645" y="62" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#93C5FD" letter-spacing="2">ILLUSTRATIVE MODEL VIEW</text>
+<g stroke="#475569" stroke-width="2"><line x1="795" y1="175" x2="700" y2="115"/><line x1="795" y1="175" x2="890" y2="115"/><line x1="795" y1="175" x2="700" y2="235"/><line x1="795" y1="175" x2="890" y2="235"/></g>
+<g fill="#64748B"><circle cx="700" cy="115" r="4"/><circle cx="890" cy="115" r="4"/><circle cx="700" cy="235" r="4"/><circle cx="890" cy="235" r="4"/></g>
+<rect x="645" y="95" width="110" height="40" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+<text x="700" y="121" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#E2E8F0">dim_customer</text>
+<rect x="725" y="82" width="46" height="24" rx="12" fill="#3B82F6"/>
+<text x="748" y="99" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">RLS</text>
+<rect x="835" y="95" width="110" height="40" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+<text x="890" y="121" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#E2E8F0">dim_product</text>
+<rect x="645" y="215" width="110" height="40" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+<text x="700" y="241" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#E2E8F0">dim_geo</text>
+<rect x="835" y="215" width="110" height="40" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+<text x="890" y="241" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#E2E8F0">dim_orders_flags</text>
+<rect x="740" y="152" width="110" height="46" rx="10" fill="#3B82F6"/>
+<text x="795" y="181" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">fact_sales</text>
+<text x="795" y="275" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#94A3B8">22 sheets → 14 tables · 11 relationships</text>
+</svg>
